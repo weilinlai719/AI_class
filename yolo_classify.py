@@ -9,8 +9,8 @@ from ultralytics import YOLO
 
 # ---------- 路徑設定 ----------
 # 用 VS Code 開啟「包含 hw2 的資料夾」；若直接開在 hw2 裡面也可以
-cwd = Path.cwd()
-BASE_DIR = cwd / "hw2" if (cwd / "hw2").is_dir() else cwd
+_here = Path(__file__).resolve().parent
+BASE_DIR = _here / "hw2" if (_here / "hw2").is_dir() else _here
 
 DATA_DIR = BASE_DIR / "flowers"              # 需含 train/ val/ 子資料夾
 TEST_DIR = BASE_DIR / "test"                 # 要預測的圖片
