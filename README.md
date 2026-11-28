@@ -63,7 +63,6 @@ fruits/
 
 > 資料集檔案較大，不一定包含在此 repo 中。若 clone 後沒有 `fruits/train` 等資料夾，請另外取得並放到上述位置。
 
-![資料集範例圖片](images/dataset-samples.png)
 
 ---
 
@@ -161,7 +160,7 @@ python fruits/predict_distinct.py
 
 程式會自動找到最新的 `best.pt`，在終端機印出每張圖片的 Top-5 類別與信心度，並以網格圖顯示預測結果。
 
-![distinct 圖片辨識結果](images/predict-distinct.png)
+![distinct 圖片辨識結果](images/15-run-result.png)
 
 ---
 
@@ -175,11 +174,11 @@ python fruits/predict_distinct.py
 
 **訓練曲線**（來自 `runs/fruits/trainX/results.png`）
 
-![訓練曲線](images/results-curves.png)
+![訓練曲線](runs/fruits/train/results.png)
 
 **混淆矩陣**（來自 `runs/fruits/trainX/confusion_matrix_normalized.png`）
 
-![混淆矩陣](images/results-confusion-matrix.png)
+![混淆矩陣](runs/fruits/train/confusion_matrix_normalized.png)
 
 **結果討論**
 
