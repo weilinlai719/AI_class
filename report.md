@@ -1,5 +1,5 @@
 # AI 圖像辨識———海蛞蝓
-羅東高中 賴洧霖
+羅東高中 賴洧霖\
 專案網址 https://github.com/weilinlai719/sea-slugs-classify/
 ## 概述
 用 YOLOv8 分類模型辨識 9 種海蛞蝓，並製作「偵測裁切 → 分類」的兩段式實驗流程。
